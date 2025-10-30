@@ -1,0 +1,250 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #f0f0f0;
+  background-color: #0d1117;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+  background: rgba(13, 17, 23, 0.8);
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
+  z-index: 999;
+}
+
+nav h1 {
+  color: #58a6ff;
+  font-size: 1.6rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #c9d1d9;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #58a6ff;
+}
+
+/* RESUME BUTTON */
+.resume-btn {
+  background: #58a6ff;
+  padding: 0.4rem 0.9rem;
+  border-radius: 4px;
+  color: #0d1117 !important;
+  font-weight: bold;
+}
+.resume-btn:hover {
+  box-shadow: 0 0 12px rgba(88,166,255,0.7);
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem 2rem;
+  gap: 3rem;
+  background: linear-gradient(135deg, #0d1117, #161b22);
+}
+
+.hero-text {
+  flex: 1 1 400px;
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  color: #58a6ff;
+}
+
+.hero h2 {
+  font-size: 2.8rem;
+  color: #c9d1d9;
+}
+
+.hero h3 {
+  color: #c9d1d9;
+  font-size: 1.2rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.hero p {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.hero-img img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #58a6ff;
+  box-shadow: 0 0 20px rgba(88, 166, 255, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.hero-img img:hover {
+  transform: scale(1.05);
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: #58a6ff;
+  color: #0d1117;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+.btn:hover {
+  box-shadow: 0 0 15px rgba(88,166,255,0.6);
+  transform: translateY(-2px);
+}
+
+/* SECTIONS */
+section {
+  padding: 5rem 2rem;
+  max-width: 900px;
+  margin: auto;
+  animation: fadeIn 1s ease forwards;
+}
+
+section:nth-child(even) {
+  background: #111820;
+}
+
+section h3 {
+  color: #58a6ff;
+  margin-bottom: 1rem;
+}
+
+section h3::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #58a6ff, #00e0ff);
+  margin-bottom: 10px;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+#projects h3 {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 2rem;
+}
+
+#projects {
+  text-align: center;
+}
+
+
+.card {
+  background: #161b22;
+  padding: 1.5rem;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 12px rgba(88,166,255,0.25);
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+}
+
+.skills li {
+  background: #21262d;
+  padding: 0.5rem 1rem;
+  border-radius: 3px;
+}
+
+.tech-icons {
+  display: flex;
+  gap: 1.2rem;
+  font-size: 3rem;
+  justify-content: center;
+  padding-top: 1rem;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+  color: #8b949e;
+  background: #161b22;
+  margin-top: 2rem;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: #58a6ff; /* your site’s accent blue */
+  text-decoration: none;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+a:hover {
+  color: #79c0ff;
+  text-shadow: 0 0 6px rgba(88, 166, 255, 0.5);
+}
+
+.card a {
+  color: #58a6ff;
+  font-weight: 500;
+}
+
+.card a:hover {
+  color: #9cd9ff;
+  text-shadow: none;
+}
+
+h3, h4 {
+  color: #58a6ff;
+}
